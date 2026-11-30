@@ -529,6 +529,57 @@ section { padding: 88px 0; }
 .addon__price-unit { font-size: 12.5px; color: var(--text-muted); }
 
 /* ============================================
+   SOLO
+   ============================================ */
+
+.solo { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+.solo__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.solo__title {
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 14px 0 16px;
+}
+
+.solo__desc { font-size: 15.5px; color: var(--text-muted); line-height: 1.7; margin-bottom: 24px; }
+
+.solo__points { display: flex; flex-direction: column; gap: 12px; list-style: none; }
+.solo__points li { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; color: var(--text-muted); }
+.solo__point-mark { color: var(--brand); font-weight: 700; }
+
+.solo__card {
+  border: 1px solid rgba(255,95,0,0.35);
+  border-radius: var(--radius-card);
+  background: linear-gradient(180deg, rgba(255,95,0,0.1), rgba(255,95,0,0.02));
+  padding: 32px;
+  text-align: center;
+}
+
+.solo__card-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-lt);
+}
+
+.solo__card-price { margin: 14px 0 24px; }
+.solo__card-price-num { font-size: 40px; font-weight: 900; letter-spacing: -0.02em; }
+.solo__card-price-unit { font-size: 14px; color: var(--text-muted); margin-left: 4px; }
+
+.solo__card-note { font-size: 12.5px; color: var(--text-dim); margin-top: 14px; line-height: 1.6; }
+.solo__card-note a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; }
+.solo__card-note a:hover { color: var(--text); }
+
+/* ============================================
    FAQ
    ============================================ */
 
@@ -673,6 +724,7 @@ section { padding: 88px 0; }
   .pricing-compare__vs { padding: 4px 0; }
 
   .waitlist__inner { grid-template-columns: 1fr; gap: 40px; }
+  .solo__inner { grid-template-columns: 1fr; gap: 32px; }
 
   .features__grid { grid-template-columns: 1fr 1fr; }
   .pricing__grid { grid-template-columns: 1fr 1fr; }
