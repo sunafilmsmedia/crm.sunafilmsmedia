@@ -12,12 +12,12 @@ if (nav) {
   }, { passive: true });
 }
 
-/* --- Formulaire de liste d'attente --- */
-const waitlistForm = document.getElementById('waitlistForm');
-const waitlistSuccess = document.getElementById('waitlistSuccess');
+/* --- Formulaire de réservation de démo --- */
+const demoForm = document.getElementById('demoForm');
+const demoSuccess = document.getElementById('demoSuccess');
 
-if (waitlistForm) {
-  waitlistForm.addEventListener('submit', (e) => {
+if (demoForm) {
+  demoForm.addEventListener('submit', (e) => {
     e.preventDefault();
 
     const data = {
@@ -39,7 +39,7 @@ if (waitlistForm) {
       }).catch(() => {});
     }
 
-    waitlistForm.hidden = true;
-    waitlistSuccess.classList.add('is-visible');
+    demoForm.hidden = true;
+    demoSuccess.classList.add('is-visible');
   });
 }

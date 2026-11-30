@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
 
@@ -40,7 +40,7 @@
         <span class="nav__logo-divider"></span>
         <span class="nav__logo-product">CRM</span>
       </a>
-      <a href="#liste-attente" class="btn btn--primary nav__cta">Liste d'attente</a>
+      <a href="#demo" class="btn btn--primary nav__cta">Réserver une démo</a>
     </div>
   </nav>
 
@@ -56,8 +56,8 @@
             Pipelines prêts à l'emploi, relances automatiques et un bot AI qui qualifie vos leads — pendant que vous fermez des transactions.
           </p>
           <div class="hero__ctas">
-            <a href="#liste-attente" class="btn btn--primary btn--lg">Rejoindre la liste d'attente</a>
-            <a href="#prix" class="btn btn--ghost btn--lg">Voir le prix</a>
+            <a href="#prix" class="btn btn--primary btn--lg">Voir les forfaits</a>
+            <a href="#demo" class="btn btn--ghost btn--lg">Réserver une démo</a>
           </div>
         </div>
 
@@ -186,25 +186,38 @@
           <p class="section__desc">Plafonné à 700 $/mois — peu importe la taille de votre équipe.</p>
         </div>
 
-        <div class="pricing__grid">
-          <div class="pricing__cell">
-            <span class="pricing__cell-n">1 courtier</span>
-            <span class="pricing__cell-price">127 $</span>
+        <div class="plans">
+          <div class="plan">
+            <span class="plan__label">Solo</span>
+            <p class="plan__for">1 courtier</p>
+            <div class="plan__price">
+              <span class="plan__price-num">127 $</span>
+              <span class="plan__price-unit">/mois</span>
+            </div>
+            <p class="plan__desc">Paiement direct en ligne, installation offerte.</p>
+            <a href="https://buy.stripe.com/aFa7sL6NL4dJ4mW9bhfQI0N" class="btn btn--primary btn--block" target="_blank" rel="noopener">Payer maintenant</a>
           </div>
-          <div class="pricing__cell">
-            <span class="pricing__cell-n">3 courtiers</span>
-            <span class="pricing__cell-price">381 $</span>
+          <div class="plan">
+            <span class="plan__label">Équipe</span>
+            <p class="plan__for">2 à 5 courtiers</p>
+            <div class="plan__price">
+              <span class="plan__price-num">Dès 254 $</span>
+              <span class="plan__price-unit">/mois</span>
+            </div>
+            <p class="plan__desc">127 $ par courtier. On configure vos pipelines ensemble.</p>
+            <a href="#demo" class="btn btn--primary btn--block">Réserver une démo</a>
           </div>
-          <div class="pricing__cell pricing__cell--capped">
-            <span class="pricing__cell-n">6 courtiers</span>
-            <span class="pricing__cell-price">700 $<small>plafonné</small></span>
-          </div>
-          <div class="pricing__cell pricing__cell--capped">
-            <span class="pricing__cell-n">10 courtiers</span>
-            <span class="pricing__cell-price">700 $<small>plafonné</small></span>
+          <div class="plan plan--capped">
+            <span class="plan__label">Agence</span>
+            <p class="plan__for">6 courtiers et plus</p>
+            <div class="plan__price">
+              <span class="plan__price-num">700 $</span>
+              <span class="plan__price-unit">/mois max.</span>
+            </div>
+            <p class="plan__desc">Plafonné à 700 $, peu importe votre croissance.</p>
+            <a href="#demo" class="btn btn--primary btn--block">Réserver une démo</a>
           </div>
         </div>
-        <p class="pricing__note">Plus votre équipe grandit, moins ça coûte par courtier.</p>
 
         <div class="addon">
           <div class="addon__info">
@@ -216,32 +229,6 @@
             <span class="addon__price-num">+50 $</span>
             <span class="addon__price-unit">/mois</span>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== SOLO ========== -->
-    <section class="solo">
-      <div class="container solo__inner">
-        <div class="solo__info">
-          <span class="mono-tag">&lt; Un seul courtier &gt;</span>
-          <h2 class="solo__title">Vous êtes <span class="font-accent">solo</span> ? Partez aujourd'hui.</h2>
-          <p class="solo__desc">Pas besoin d'attendre une équipe. La version solo du CRM se paie directement en ligne — installation offerte, aucune attente sur la liste.</p>
-          <ul class="solo__points">
-            <li><span class="solo__point-mark">+</span> Pipelines, relances et bot AI inclus</li>
-            <li><span class="solo__point-mark">+</span> Installation offerte, prête en quelques jours</li>
-            <li><span class="solo__point-mark">+</span> Aucun engagement — annulez à tout moment</li>
-          </ul>
-        </div>
-
-        <div class="solo__card">
-          <span class="solo__card-label">Version solo</span>
-          <div class="solo__card-price">
-            <span class="solo__card-price-num">127 $</span>
-            <span class="solo__card-price-unit">/mois</span>
-          </div>
-          <a href="https://buy.stripe.com/aFa7sL6NL4dJ4mW9bhfQI0N" class="btn btn--primary btn--lg btn--block" target="_blank" rel="noopener">Payer maintenant</a>
-          <p class="solo__card-note">Plusieurs courtiers ? <a href="#liste-attente">Rejoignez la liste d'attente</a> pour le prix d'équipe.</p>
         </div>
       </div>
     </section>
@@ -279,24 +266,24 @@
       </div>
     </section>
 
-    <!-- ========== LISTE D'ATTENTE ========== -->
-    <section class="waitlist" id="liste-attente">
-      <div class="container waitlist__inner">
+    <!-- ========== DÉMO ========== -->
+    <section class="demo" id="demo">
+      <div class="container demo__inner">
         <div>
-          <span class="mono-tag">&lt; Prochaine étape &gt;</span>
-          <h2 class="waitlist__title">Rejoignez la <span class="font-accent">liste d'attente</span>.</h2>
-          <p class="waitlist__desc">Les premières équipes inscrites seront installées en premier.</p>
-          <div class="waitlist__points">
-            <div class="waitlist__point"><span class="waitlist__point-mark">+</span> 127 $/mois par courtier, plafonné à 700 $</div>
-            <div class="waitlist__point"><span class="waitlist__point-mark">+</span> Installation offerte</div>
-            <div class="waitlist__point"><span class="waitlist__point-mark">+</span> On vous contacte dans les 24h</div>
+          <span class="mono-tag">&lt; Pour les équipes &gt;</span>
+          <h2 class="demo__title">Réservez votre <span class="font-accent">démo</span>.</h2>
+          <p class="demo__desc">On regarde la structure de votre équipe ensemble et on configure vos pipelines en direct.</p>
+          <div class="demo__points">
+            <div class="demo__point"><span class="demo__point-mark">+</span> 127 $/mois par courtier, plafonné à 700 $</div>
+            <div class="demo__point"><span class="demo__point-mark">+</span> Installation offerte</div>
+            <div class="demo__point"><span class="demo__point-mark">+</span> On vous contacte dans les 24h</div>
           </div>
         </div>
 
-        <div class="waitlist__card">
-          <form id="waitlistForm">
-            <h3 class="waitlist__card-title">Rejoindre la liste d'attente</h3>
-            <p class="waitlist__card-sub">On vous contacte pour planifier votre installation.</p>
+        <div class="demo__card">
+          <form id="demoForm">
+            <h3 class="demo__card-title">Réserver une démo</h3>
+            <p class="demo__card-sub">On vous contacte pour planifier votre démo.</p>
 
             <div class="field">
               <label for="f-nom">Nom complet</label>
@@ -311,14 +298,14 @@
               <input type="number" id="f-nb-courtiers" name="nbCourtiers" placeholder="Ex. 5" min="1" required />
             </div>
 
-            <button type="submit" class="btn btn--primary btn--lg btn--block">Rejoindre la liste d'attente</button>
-            <p class="waitlist__note">Aucun engagement.<br />En soumettant, tu acceptes nos <a href="/conditions">conditions d'utilisation</a> et notre <a href="/privacy">politique de confidentialité</a>.</p>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Réserver une démo</button>
+            <p class="demo__note">Aucun engagement.<br />En soumettant, tu acceptes nos <a href="/conditions">conditions d'utilisation</a> et notre <a href="/privacy">politique de confidentialité</a>.</p>
           </form>
 
-          <div class="waitlist__success" id="waitlistSuccess">
-            <span class="waitlist__success-icon">✓</span>
-            <p class="waitlist__success-title">Inscription reçue</p>
-            <p class="waitlist__success-desc">On vous contacte dans les 24h pour planifier votre installation.</p>
+          <div class="demo__success" id="demoSuccess">
+            <span class="demo__success-icon">✓</span>
+            <p class="demo__success-title">Demande reçue</p>
+            <p class="demo__success-desc">On vous contacte dans les 24h pour planifier votre démo.</p>
           </div>
         </div>
       </div>
@@ -340,6 +327,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
