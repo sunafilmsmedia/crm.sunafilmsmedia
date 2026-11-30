@@ -479,7 +479,11 @@ section { padding: 88px 0; }
   color: var(--text-dim);
   text-align: center;
   margin-top: 14px;
+  line-height: 1.6;
 }
+
+.demo__note a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; }
+.demo__note a:hover { color: var(--text); }
 
 .demo__success {
   display: none;
@@ -512,6 +516,21 @@ section { padding: 88px 0; }
 .footer__logo { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; }
 .footer__logo-img { height: 22px; width: auto; }
 .footer__copy { font-size: 13px; color: var(--text-dim); }
+
+.footer__legal {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer__legal a {
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.footer__legal a:hover { color: var(--text); }
 
 /* ============================================
    RESPONSIVE
