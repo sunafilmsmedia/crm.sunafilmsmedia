@@ -12,19 +12,18 @@ if (nav) {
   }, { passive: true });
 }
 
-/* --- Formulaire de démo --- */
-const demoForm = document.getElementById('demoForm');
-const demoSuccess = document.getElementById('demoSuccess');
+/* --- Formulaire de liste d'attente --- */
+const waitlistForm = document.getElementById('waitlistForm');
+const waitlistSuccess = document.getElementById('waitlistSuccess');
 
-if (demoForm) {
-  demoForm.addEventListener('submit', (e) => {
+if (waitlistForm) {
+  waitlistForm.addEventListener('submit', (e) => {
     e.preventDefault();
 
     const data = {
       nom: document.getElementById('f-nom').value.trim(),
       courriel: document.getElementById('f-courriel').value.trim(),
-      telephone: document.getElementById('f-telephone').value.trim(),
-      agence: document.getElementById('f-agence').value.trim(),
+      nbCourtiers: document.getElementById('f-nb-courtiers').value.trim(),
       source: 'crm.sunafilmsmedia.com',
       date: new Date().toISOString(),
     };
@@ -40,7 +39,7 @@ if (demoForm) {
       }).catch(() => {});
     }
 
-    demoForm.hidden = true;
-    demoSuccess.classList.add('is-visible');
+    waitlistForm.hidden = true;
+    waitlistSuccess.classList.add('is-visible');
   });
 }

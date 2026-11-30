@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CRM pour courtiers immobiliers et hypothécaires | Suna Films Media</title>
-  <meta name="description" content="Le CRM qui centralise vos leads, les qualifie et les relance automatiquement jusqu'au rendez-vous. Réservez une démo." />
+  <meta name="description" content="Le CRM bâti pour les courtiers du Québec : pipelines prêts à l'emploi, relances automatiques, bot AI sur mesure. 127 $/mois par courtier, plafonné à 700 $." />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#080808" />
   <link rel="canonical" href="https://crm.sunafilmsmedia.com/" />
 
-  <!-- Webhook de réservation de démo (GoHighLevel) — à remplir avant la mise en ligne -->
+  <!-- Webhook de la liste d'attente (GoHighLevel) — à remplir avant la mise en ligne -->
   <meta name="webhook-url" content="" />
 
   <link rel="icon" type="image/png" href="assets/sfm-logo-badge.png" />
@@ -20,14 +20,14 @@
   <meta property="og:locale" content="fr_CA" />
   <meta property="og:url" content="https://crm.sunafilmsmedia.com/" />
   <meta property="og:title" content="CRM pour courtiers immobiliers et hypothécaires | Suna Films Media" />
-  <meta property="og:description" content="Le CRM qui centralise vos leads, les qualifie et les relance automatiquement jusqu'au rendez-vous." />
+  <meta property="og:description" content="Le CRM bâti pour les courtiers du Québec. 127 $/mois par courtier, plafonné à 700 $." />
   <meta property="og:image" content="https://crm.sunafilmsmedia.com/assets/sfm-logo-badge.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
 
@@ -39,7 +39,7 @@
         <span class="nav__logo-divider"></span>
         <span class="nav__logo-product">CRM</span>
       </a>
-      <a href="#demo" class="btn btn--primary nav__cta">Réserver une démo</a>
+      <a href="#liste-attente" class="btn btn--primary nav__cta">Liste d'attente</a>
     </div>
   </nav>
 
@@ -47,183 +47,217 @@
 
     <!-- ========== HERO ========== -->
     <section class="hero">
-      <div class="container hero__inner">
-        <span class="mono-tag hero__tag">&lt; Notre CRM · inclus dans vos forfaits &gt;</span>
-
-        <h1 class="hero__title">Plus aucun lead ne tombe <em>entre les craques</em>.</h1>
-
-        <p class="hero__subtitle">
-          Vos publicités, votre site et vos outils de qualification envoient leurs leads directement dans un seul CRM — qualifiés, relancés par SMS et courriel, jusqu'au rendez-vous.
-        </p>
-
-        <div class="hero__ctas">
-          <a href="#demo" class="btn btn--primary btn--lg">Réserver une démo</a>
-          <a href="#comment" class="btn btn--ghost btn--lg">Voir comment ça marche</a>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="mono-tag">&lt; CRM pour courtiers · Québec &gt;</span>
+          <h1 class="hero__title">Le CRM bâti pour les courtiers du Québec.</h1>
+          <p class="hero__subtitle">
+            Pipelines prêts à l'emploi, relances automatiques et un bot AI qui qualifie vos leads — pendant que vous fermez des transactions.
+          </p>
+          <div class="hero__ctas">
+            <a href="#liste-attente" class="btn btn--primary btn--lg">Rejoindre la liste d'attente</a>
+            <a href="#prix" class="btn btn--ghost btn--lg">Voir le prix</a>
+          </div>
         </div>
 
-        <div class="hero__flow">
-          <span class="hero__flow-pill">Un lead arrive</span>
-          <span class="hero__flow-arrow">→</span>
-          <span class="hero__flow-pill">Qualifié automatiquement</span>
-          <span class="hero__flow-arrow">→</span>
-          <span class="hero__flow-pill">Relancé par SMS/courriel</span>
-          <span class="hero__flow-arrow">→</span>
-          <span class="hero__flow-pill hero__flow-pill--last">Rendez-vous pris</span>
+        <div class="pipeline">
+          <div class="pipeline__head">
+            <span class="mono-tag">&lt; Pipeline acheteur &gt;</span>
+            <span class="pipeline__head-label">Exemple en direct</span>
+          </div>
+          <div class="pipeline__stages">
+            <div class="pipeline__stage">
+              <span class="pipeline__dot"></span>
+              <div class="pipeline__stage-body">
+                <span class="pipeline__stage-name">Nouveau lead</span>
+                <span class="pipeline__badge">⚡ Texto automatique</span>
+              </div>
+            </div>
+            <div class="pipeline__stage">
+              <span class="pipeline__dot"></span>
+              <div class="pipeline__stage-body">
+                <span class="pipeline__stage-name">Qualifié</span>
+                <span class="pipeline__badge">🤖 Bot AI</span>
+              </div>
+            </div>
+            <div class="pipeline__stage">
+              <span class="pipeline__dot"></span>
+              <div class="pipeline__stage-body">
+                <span class="pipeline__stage-name">Rendez-vous fixé</span>
+                <span class="pipeline__badge">🔔 Rappel la veille</span>
+              </div>
+            </div>
+            <div class="pipeline__stage pipeline__stage--last">
+              <span class="pipeline__dot"></span>
+              <div class="pipeline__stage-body">
+                <span class="pipeline__stage-name">En réflexion</span>
+                <span class="pipeline__badge">🔁 Relance aux 7 jours</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== PROBLEM ========== -->
-    <section class="problem">
-      <div class="container problem__grid">
-        <div>
-          <span class="mono-tag">&lt; Le problème &gt;</span>
-          <h2 class="problem__title">Vos leads vivent <span>partout</span>, sauf au même endroit.</h2>
-        </div>
-        <div class="problem__list">
-          <div class="problem__item">
-            <span class="problem__item-mark">01</span>
-            <p><strong>Vos leads Meta arrivent dans Messenger</strong>, ceux de votre site par courriel, ceux de vos appels sur un calepin ou dans vos textos.</p>
-          </div>
-          <div class="problem__item">
-            <span class="problem__item-mark">02</span>
-            <p><strong>Personne ne relance avant 24 à 48 heures</strong> — un lead immobilier refroidit en quelques heures à peine.</p>
-          </div>
-          <div class="problem__item">
-            <span class="problem__item-mark">03</span>
-            <p><strong>Impossible de savoir quelle campagne ramène réellement des rendez-vous</strong>, juste des clics et des « j'aime ».</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== FEATURES ========== -->
-    <section class="features" id="comment">
+    <!-- ========== PRICE COMPARISON ========== -->
+    <section class="pricing-compare">
       <div class="container">
         <div class="section__head">
-          <span class="mono-tag">&lt; Ce que le CRM fait pour vous &gt;</span>
-          <h2 class="section__title">Un seul endroit pour chaque lead.</h2>
+          <span class="mono-tag">&lt; La comparaison &gt;</span>
+          <h2 class="section__title">Un CRM standard coûte cher pour une équipe.</h2>
+        </div>
+
+        <div class="pricing-compare__grid">
+          <div class="pricing-compare__card">
+            <span class="pricing-compare__label">CRM standard</span>
+            <span class="pricing-compare__price pricing-compare__price--muted">~1 000 $<small>/mois</small></span>
+            <span class="pricing-compare__note">Pour une équipe de 7 à 8 courtiers</span>
+          </div>
+          <div class="pricing-compare__vs">vs</div>
+          <div class="pricing-compare__card pricing-compare__card--brand">
+            <span class="pricing-compare__label">Notre CRM</span>
+            <span class="pricing-compare__price">700 $<small>/mois max.</small></span>
+            <span class="pricing-compare__note">Pour la même équipe, peu importe sa taille</span>
+          </div>
+        </div>
+
+        <p class="pricing-compare__hook">C'est là qu'on gagne.</p>
+      </div>
+    </section>
+
+    <!-- ========== INCLUS ========== -->
+    <section class="features" id="inclus">
+      <div class="container">
+        <div class="section__head">
+          <span class="mono-tag">&lt; Ce qui est inclus &gt;</span>
+          <h2 class="section__title">Tout est déjà construit.</h2>
         </div>
 
         <div class="features__grid">
           <div class="feature">
             <span class="feature__num">01</span>
-            <h3 class="feature__title">Centralisation</h3>
-            <p class="feature__desc">Chaque lead — publicités, site, appels, formulaires de qualification — atterrit au même endroit, automatiquement.</p>
+            <h3 class="feature__title">Pipelines déjà montés</h3>
+            <p class="feature__desc">Acheteur, vendeur : les pipelines sont prêts à l'emploi dès le premier jour, pas besoin de les construire.</p>
           </div>
           <div class="feature">
             <span class="feature__num">02</span>
-            <h3 class="feature__title">Qualification automatique</h3>
-            <p class="feature__desc">Le lead est noté selon son budget, son échéancier et son intention avant même que vous le voyiez.</p>
+            <h3 class="feature__title">Relances automatiques</h3>
+            <p class="feature__desc">SMS et courriel déclenchés automatiquement, sans que personne n'ait à y penser.</p>
           </div>
           <div class="feature">
             <span class="feature__num">03</span>
-            <h3 class="feature__title">Relance automatique</h3>
-            <p class="feature__desc">Séquences SMS et courriel déclenchées dans les minutes qui suivent la demande, pas le lendemain.</p>
+            <h3 class="feature__title">Bot AI sur mesure</h3>
+            <p class="feature__desc">Configuré pour parler comme votre équipe et qualifier vos leads en tout temps.</p>
           </div>
           <div class="feature">
             <span class="feature__num">04</span>
-            <h3 class="feature__title">Rendez-vous automatiques</h3>
-            <p class="feature__desc">Le lead réserve directement un créneau dans votre agenda, sans aller-retour par courriel.</p>
+            <h3 class="feature__title">Textos au prix coûtant</h3>
+            <p class="feature__desc">Aucune marge cachée sur l'envoi de SMS — vous payez le vrai prix.</p>
           </div>
           <div class="feature">
             <span class="feature__num">05</span>
-            <h3 class="feature__title">Pipeline visuel</h3>
-            <p class="feature__desc">Vous voyez en un coup d'œil qui relancer, qui a un rendez-vous, qui est prêt à signer.</p>
+            <h3 class="feature__title">Support humain</h3>
+            <p class="feature__desc">Quelqu'un de notre équipe répond directement, pas un ticket qui traîne.</p>
           </div>
           <div class="feature">
             <span class="feature__num">06</span>
-            <h3 class="feature__title">Rapports clairs</h3>
-            <p class="feature__desc">Quelle campagne, quelle page et quel lead ont généré un rendez-vous — pas juste un clic.</p>
+            <h3 class="feature__title">Installation offerte</h3>
+            <p class="feature__desc">On configure tout pour vous, sans frais, avant votre premier lead.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== COMPARE ========== -->
-    <section class="compare">
+    <!-- ========== PREUVE ========== -->
+    <section class="proof">
+      <div class="container proof__inner">
+        <span class="proof__number">30+</span>
+        <p class="proof__desc">CRM sur mesure déjà bâtis pour des courtiers au Québec. Le vôtre peut être le prochain.</p>
+      </div>
+    </section>
+
+    <!-- ========== PRIX ========== -->
+    <section class="pricing" id="prix">
       <div class="container">
         <div class="section__head">
-          <span class="mono-tag">&lt; Avant / après &gt;</span>
-          <h2 class="section__title">Ce qui change concrètement.</h2>
+          <span class="mono-tag">&lt; Le prix &gt;</span>
+          <h2 class="section__title">127 $ par mois, par courtier.</h2>
+          <p class="section__desc">Plafonné à 700 $/mois — peu importe la taille de votre équipe.</p>
         </div>
 
-        <div class="compare__table">
-          <div class="compare__row compare__row--head">
-            <div class="compare__cell"></div>
-            <div class="compare__cell compare__cell--head">Sans CRM centralisé</div>
-            <div class="compare__cell compare__cell--head is-brand">Avec le CRM Suna</div>
+        <div class="pricing__grid">
+          <div class="pricing__cell">
+            <span class="pricing__cell-n">1 courtier</span>
+            <span class="pricing__cell-price">127 $</span>
           </div>
-          <div class="compare__row">
-            <div class="compare__cell compare__cell--label">Délai de première réponse</div>
-            <div class="compare__cell compare__cell--before">Quelques heures à quelques jours</div>
-            <div class="compare__cell compare__cell--after">Quelques minutes, automatiquement</div>
+          <div class="pricing__cell">
+            <span class="pricing__cell-n">3 courtiers</span>
+            <span class="pricing__cell-price">381 $</span>
           </div>
-          <div class="compare__row">
-            <div class="compare__cell compare__cell--label">Où vivent vos leads</div>
-            <div class="compare__cell compare__cell--before">Messenger, courriel, calepin, textos</div>
-            <div class="compare__cell compare__cell--after">Un seul pipeline</div>
+          <div class="pricing__cell pricing__cell--capped">
+            <span class="pricing__cell-n">6 courtiers</span>
+            <span class="pricing__cell-price">700 $<small>plafonné</small></span>
           </div>
-          <div class="compare__row">
-            <div class="compare__cell compare__cell--label">Qui relance</div>
-            <div class="compare__cell compare__cell--before">Vous, quand vous y pensez</div>
-            <div class="compare__cell compare__cell--after">Des séquences automatiques</div>
-          </div>
-          <div class="compare__row">
-            <div class="compare__cell compare__cell--label">Ce que vous savez</div>
-            <div class="compare__cell compare__cell--before">Combien de leads sont entrés</div>
-            <div class="compare__cell compare__cell--after">Combien de rendez-vous, et d'où ils viennent</div>
+          <div class="pricing__cell pricing__cell--capped">
+            <span class="pricing__cell-n">10 courtiers</span>
+            <span class="pricing__cell-price">700 $<small>plafonné</small></span>
           </div>
         </div>
+        <p class="pricing__note">Plus votre équipe grandit, moins ça coûte par courtier.</p>
       </div>
     </section>
 
-    <!-- ========== STEPS ========== -->
-    <section class="steps">
+    <!-- ========== FAQ ========== -->
+    <section class="faq">
       <div class="container">
         <div class="section__head">
-          <span class="mono-tag">&lt; Comment ça marche &gt;</span>
-          <h2 class="section__title">Trois étapes, rien à configurer de votre côté.</h2>
+          <span class="mono-tag">&lt; Questions fréquentes &gt;</span>
+          <h2 class="section__title">Ce que les courtiers nous demandent.</h2>
         </div>
 
-        <div class="steps__grid">
-          <div class="step">
-            <span class="step__num">01 — Connexion</span>
-            <h3 class="step__title">On branche tout pour vous</h3>
-            <p class="step__desc">Vos publicités, votre site et vos outils de qualification sont connectés au CRM dès le départ.</p>
+        <div class="faq__list">
+          <div class="faq__item">
+            <h3 class="faq__q">J'ai déjà un CRM, est-ce compliqué de changer ?</h3>
+            <p class="faq__a">Non. On s'occupe de la migration et de la configuration — vous n'avez rien à construire de votre côté.</p>
           </div>
-          <div class="step">
-            <span class="step__num">02 — Qualification &amp; relance</span>
-            <h3 class="step__title">Chaque lead est traité automatiquement</h3>
-            <p class="step__desc">Notation, relance par SMS et courriel jusqu'à la prise de rendez-vous — sans intervention manuelle.</p>
+          <div class="faq__item">
+            <h3 class="faq__q">Mes clients vont-ils savoir qu'ils parlent à un bot ?</h3>
+            <p class="faq__a">Le bot est configuré pour répondre comme votre équipe, et transfère à une vraie personne dès qu'un client le demande.</p>
           </div>
-          <div class="step">
-            <span class="step__num">03 — Suivi</span>
-            <h3 class="step__title">Vous travaillez dans un seul pipeline</h3>
-            <p class="step__desc">Avec un rapport qui montre exactement ce qui fonctionne, campagne par campagne.</p>
+          <div class="faq__item">
+            <h3 class="faq__q">Qu'est-ce qui arrive si mon équipe change de taille ?</h3>
+            <p class="faq__a">Le prix s'ajuste automatiquement par courtier, plafonné à 700 $/mois — jamais plus cher, peu importe votre croissance.</p>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">Combien de temps avant que ce soit fonctionnel ?</h3>
+            <p class="faq__a">L'installation est offerte et prend quelques jours ouvrables, pas des semaines.</p>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">Mes données sont-elles en sécurité ?</h3>
+            <p class="faq__a">Vos leads et vos données restent dans votre compte, protégés et jamais revendus à des tiers.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== DEMO / FINAL CTA ========== -->
-    <section class="demo" id="demo">
-      <div class="container demo__inner">
+    <!-- ========== LISTE D'ATTENTE ========== -->
+    <section class="waitlist" id="liste-attente">
+      <div class="container waitlist__inner">
         <div>
           <span class="mono-tag">&lt; Prochaine étape &gt;</span>
-          <h2 class="demo__title">Réservez votre <span>démo</span>.</h2>
-          <p class="demo__desc">15 minutes pour voir le CRM avec vos propres campagnes, et comment vos leads actuels s'y intégreraient.</p>
-          <div class="demo__points">
-            <div class="demo__point"><span class="demo__point-mark">+</span> Déjà inclus dans les forfaits Suna Films Media</div>
-            <div class="demo__point"><span class="demo__point-mark">+</span> Configuré pour vous, rien à installer</div>
-            <div class="demo__point"><span class="demo__point-mark">+</span> On vous contacte dans les 24h</div>
+          <h2 class="waitlist__title">Rejoignez la <span>liste d'attente</span>.</h2>
+          <p class="waitlist__desc">Les premières équipes inscrites seront installées en premier.</p>
+          <div class="waitlist__points">
+            <div class="waitlist__point"><span class="waitlist__point-mark">+</span> 127 $/mois par courtier, plafonné à 700 $</div>
+            <div class="waitlist__point"><span class="waitlist__point-mark">+</span> Installation offerte</div>
+            <div class="waitlist__point"><span class="waitlist__point-mark">+</span> On vous contacte dans les 24h</div>
           </div>
         </div>
 
-        <div class="demo__card">
-          <form id="demoForm">
-            <h3 class="demo__card-title">Vos coordonnées</h3>
-            <p class="demo__card-sub">On vous contacte pour planifier votre démo.</p>
+        <div class="waitlist__card">
+          <form id="waitlistForm">
+            <h3 class="waitlist__card-title">Rejoindre la liste d'attente</h3>
+            <p class="waitlist__card-sub">On vous contacte pour planifier votre installation.</p>
 
             <div class="field">
               <label for="f-nom">Nom complet</label>
@@ -234,22 +268,18 @@
               <input type="email" id="f-courriel" name="courriel" placeholder="vous@courtier.com" required />
             </div>
             <div class="field">
-              <label for="f-telephone">Téléphone</label>
-              <input type="tel" id="f-telephone" name="telephone" placeholder="514 000-0000" />
-            </div>
-            <div class="field">
-              <label for="f-agence">Nom de l'agence</label>
-              <input type="text" id="f-agence" name="agence" placeholder="Votre agence" />
+              <label for="f-nb-courtiers">Nombre de courtiers</label>
+              <input type="number" id="f-nb-courtiers" name="nbCourtiers" placeholder="Ex. 5" min="1" required />
             </div>
 
-            <button type="submit" class="btn btn--primary btn--lg btn--block">Réserver ma démo</button>
-            <p class="demo__note">Aucun engagement. On vous contacte dans les 24h.<br />En soumettant, tu acceptes nos <a href="/conditions">conditions d'utilisation</a> et notre <a href="/privacy">politique de confidentialité</a>.</p>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Rejoindre la liste d'attente</button>
+            <p class="waitlist__note">Aucun engagement.<br />En soumettant, tu acceptes nos <a href="/conditions">conditions d'utilisation</a> et notre <a href="/privacy">politique de confidentialité</a>.</p>
           </form>
 
-          <div class="demo__success" id="demoSuccess">
-            <span class="demo__success-icon">✓</span>
-            <p class="demo__success-title">Demande envoyée</p>
-            <p class="demo__success-desc">On vous contacte dans les 24h pour planifier votre démo.</p>
+          <div class="waitlist__success" id="waitlistSuccess">
+            <span class="waitlist__success-icon">✓</span>
+            <p class="waitlist__success-title">Inscription reçue</p>
+            <p class="waitlist__success-desc">On vous contacte dans les 24h pour planifier votre installation.</p>
           </div>
         </div>
       </div>
@@ -271,6 +301,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=1"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
